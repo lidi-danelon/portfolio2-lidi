@@ -5,7 +5,7 @@ Documentação de testes manuais do **TechAdopt**, uma plataforma web desenvolvi
 ## Documentação completa (Notion)
 Acesse o portfólio completo com análise, plano de testes, casos de teste, bug reports e evidências:
 
-- **[Abrir portfólio no Notion](https://fair-comet-633.notion.site/TechAdopt-QA-3c57092cc8e9809ebb69c028ddf71639?source=copy_link)**
+- **[Abrir portfólio no Notion](https://fair-comet-633.notion.site/TechAdopt-QA-3c57092cc8e9809ebb69c028ddf71639?source=copy_link)** 
 - **[Acessar o site TechAdopt](https://caikke.github.io/TechAdopt/index.html)**
 
 ## O que foi documentado
